@@ -1,28 +1,28 @@
 # Text Mining and Corruption Risk in Public Procurement
 
-**One-page outline for possible master's thesis**  
-Nini Rizhamadze · MSc Data Science and Statistics · University of Palermo
+## The idea
 
-## Research problem
+Public tenders already have structured red flags - one bidder, short deadlines, closed procedures. But tenders also have text. Sometimes the description looks oddly specific, like it was written for one company. I want to check whether that text adds anything useful beyond the usual red flags.
 
-Public procurement is a major channel for corruption risk. Standard “red flags” use structured fields (single bidder, short deadlines, non-open procedures). Tender notices also contain free text. The open question is whether that text carries additional signal about risk — for example descriptions that look unusually tailored to one supplier — beyond the structured indicators already used in the literature.
+## Questions
 
-## Research questions
+- Which text features of tender descriptions - specificity, unusual wording, similarity to other tenders - line up with high-risk outcomes like single bidding?
+- How much does text help after controlling for the structured red flags people already use?
+- Do these text signals cluster by authority, sector, or region?
 
-1. Which textual features of tender descriptions (specificity, atypical wording, similarity to other tenders) predict high-risk outcomes such as single bidding?
-2. How much does text add after controlling for established structured red flags?
-3. Do text-based risk signals cluster by contracting authority, sector or region?
-
-## Data (public)
+## Data
 
 - Italian ANAC open procurement data
-- EU Tenders Electronic Daily (TED)
-- Structured fields for procedure type, number of bidders, deadlines, contracting authority, location
+- EU TED notices
+- Structured fields: procedure type, number of bidders, deadlines, contracting authority, location
 
-## Methods
+## Approach
 
-Text similarity and specificity measures on tender descriptions; classical text mining / embeddings for representation; statistical models of single-bidder and related outcomes with structured controls; comparison of models with and without text features. The goal is not to “prove corruption,” but to test whether text improves risk screening relative to structured indicators alone.
+- Build text measures from tender descriptions
+- Combine them with the usual structured indicators
+- Compare models with and without the text features
+- I am not trying to "prove corruption" - the point is whether text improves risk screening when the true outcome is unobserved and we only have proxies
 
-## Why it fits a thesis in this programme
+## Main risk
 
-The work sits at the intersection of **text mining and applied statistical modelling**, with large open administrative data. The main risk is that true corruption is unobserved, so outcomes are proxies (as in existing red-flag research). The contribution is testing whether tender text adds predictive value beyond those proxies.
+Corruption itself is hard to observe, so the outcome has to be a proxy, same as in existing red-flag research. The contribution is testing whether the text actually helps.

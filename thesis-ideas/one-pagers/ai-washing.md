@@ -1,30 +1,31 @@
 # AI-Washing: Corporate AI Talk vs. Real AI Activity
 
-**One-page outline for possible master's thesis**  
-Nini Rizhamadze · MSc Data Science and Statistics · University of Palermo
+## The idea
 
-## Research problem
+Companies talk about AI a lot in their filings. Some of that talk is concrete - products, deployments, real use. Some of it is vague. Regulators have already started fining firms for misleading AI claims. I want to measure that gap: what companies say vs what they actually do.
 
-Since late 2022, mentions of AI in company filings have risen sharply. Some firms describe concrete products and deployments; others use vague language. Regulators have started to treat misleading AI claims as a compliance issue (e.g. SEC enforcement in 2024). The open question is whether “AI talk” can be measured in a way that separates substance from rhetoric, and whether that gap matters for markets.
+## Questions
 
-## Research questions
+- Can I separate substantive AI claims from vague ones in annual reports, and do LLMs do this better than simpler text methods?
+- Do companies that talk more about AI also show more real AI activity - patents, R&D?
+- Do markets reward vague talk the same as real talk?
+- Did the language change after regulators started paying attention?
 
-1. Can AI passages in annual reports be classified reliably as *substantive* vs. *vague*, and how do LLM-based classifiers compare with simpler text-mining baselines?
-2. Do firms with more AI talk also show more real AI activity (AI patents, R&D intensity)?
-3. Do markets reward vague talk as much as substantive talk?
-4. Did vague AI language decline after regulatory attention to AI-washing?
+## Data
 
-## Data (public)
+- SEC EDGAR 10-K filings
+- SEC company facts for R&D and revenues
+- USPTO AI patent data
+- Stock prices
 
-- SEC EDGAR full-text 10-K filings
-- SEC XBRL company facts (R&D, revenues)
-- USPTO Artificial Intelligence Patent Dataset / PatentsView
-- Stock returns (Yahoo Finance; WRDS if available)
+## Approach
 
-## Methods
+- Pull AI-related passages from filings
+- Classify them as substantive or vague, and check the classification against a sample I label myself
+- Link the talk scores to patents and R&D
+- Look at market reactions around filings
+- Compare before and after enforcement actions
 
-Text classification of AI passages (LLM + classical baseline, validated on a hand-labelled sample); topic/embedding summaries of what firms say; panel regressions linking talk to patents/R&D; event studies around filings; difference-in-differences around enforcement episodes.
+## Main risk
 
-## Why it fits a thesis in this programme
-
-Core work is **data/text mining + statistical modelling** at scale, with a clear empirical object and free data. The main risk is a crowded literature; the distinctive angle is validated substantive-vs-vague measurement tied to patent-based “substance.”
+There is already work on AI talk in markets. The part I care about is measuring substance vs vagueness carefully and connecting it to patents, not just counting how often companies say "AI".
