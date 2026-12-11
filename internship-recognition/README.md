@@ -9,8 +9,8 @@ with Prof. Erasmo Vassallo (December 2026).
 
 | File | Purpose |
 |------|---------|
-| `Modello_istanza_convalida_COMPILED.docx` | Filled university application form |
-| `Relazione_dettagliata_attivita_Nini_Rizhamadze.docx` | Detailed activity report (Prof. asked for this; **your signature only**) |
+| `Modello_istanza_convalida_COMPILED.docx` | Filled university application form (long description boxes in **English**) |
+| `Relazione_dettagliata_attivita_Nini_Rizhamadze.docx` | Detailed activity report in **English** (Prof. asked for this; **your signature only**) |
 | `source-documents/` | Contract, Letter of Work Recognition, CV, professor email PDF |
 
 ## Key facts used
