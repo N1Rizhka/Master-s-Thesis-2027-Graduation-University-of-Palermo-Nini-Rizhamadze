@@ -10,7 +10,7 @@ with Prof. Erasmo Vassallo (December 2026).
 | File | Purpose |
 |------|---------|
 | `Modello_istanza_convalida_COMPILED.docx` | Filled university application form (long description boxes in **English**) |
-| `Relazione_dettagliata_attivita_Nini_Rizhamadze.docx` | Detailed activity report in **English** (Prof. asked for this; **your signature only**) |
+| `Relazione_dettagliata_attivita_Nini_Rizhamadze.docx` | Expanded detailed activity report in **English** (~4 pages: team cadence, A/B/C examples, Mixpanel/Tableau ownership, event taxonomy, tools; **your signature only**) |
 | `source-documents/` | Contract, Letter of Work Recognition, CV, professor email PDF |
 
 ## Key facts used
